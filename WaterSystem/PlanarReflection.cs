@@ -24,11 +24,11 @@ public class PlanarReflection : MonoBehaviour
     // camera. We render reflections and do other updates here.
     // Because the script executes in edit mode, reflections for the scene view
     // camera will just work!
-    public void OnWillRenderObject()
+    public void Update()
     {
-        var rend = GetComponent<Renderer>();
-        if (!enabled || !rend || !rend.enabled)
-            return;
+        // var rend = GetComponent<Renderer>();
+        // if (!enabled || !rend || !rend.enabled)
+        //     return;
 
         Camera cam = Camera.current;
         if (!cam)
