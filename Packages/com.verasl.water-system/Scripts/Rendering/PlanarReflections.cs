@@ -5,7 +5,7 @@ using UnityEngine.Serialization;
 namespace UnityEngine.Rendering.LWRP
 {
     [ImageEffectAllowedInSceneView]
-    public class PlanerReflections : MonoBehaviour, IBeforeCameraRender
+    public class PlanarReflections : MonoBehaviour, IBeforeCameraRender
     {
         [System.Serializable]
         public enum ResolutionMulltiplier
@@ -192,6 +192,7 @@ namespace UnityEngine.Rendering.LWRP
                     typeof(Camera));
             LWRPAdditionalCameraData lwrpCamData =
                 go.AddComponent(typeof(LWRPAdditionalCameraData)) as LWRPAdditionalCameraData;
+            LWRPAdditionalCameraData lwrpCamDataCurrent = currentCamera.GetComponent<LWRPAdditionalCameraData>();
             lwrpCamData.renderShadows = false; // turn off shadows for the reflection camera
             lwrpCamData.requiresColorOption = CameraOverrideOption.Off;
             lwrpCamData.requiresDepthOption = CameraOverrideOption.Off;
@@ -202,7 +203,7 @@ namespace UnityEngine.Rendering.LWRP
             reflectionCamera.depth = -10;
             reflectionCamera.enabled = false;
             reflectionCamera.allowHDR = currentCamera.allowHDR;
-            go.hideFlags = HideFlags.DontSave;
+            go.hideFlags = HideFlags.HideAndDontSave;
 
             return reflectionCamera;
         }
@@ -236,7 +237,7 @@ namespace UnityEngine.Rendering.LWRP
             if (m_ReflectionTexture == null)
             {
                 m_ReflectionTexture = RenderTexture.GetTemporary(res.x, res.y, 16,
-                    GraphicsFormatUtility.GetGraphicsFormat(RenderTextureFormat.DefaultHDR, true));
+                    GraphicsFormatUtility.GetGraphicsFormat(RenderTextureFormat.RGB111110Float, true));
             }
 
             
