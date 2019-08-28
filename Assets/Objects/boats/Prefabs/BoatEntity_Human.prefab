@@ -379,7 +379,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8e14db15b85a74d2288a792b27ee0fa6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  Human: 0
+  Human: 1
   RandomizeColors: 1
   boatRenderer: {fileID: 0}
   engine: {fileID: 9074881464304324807}

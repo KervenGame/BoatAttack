@@ -37,7 +37,7 @@ namespace WaterSystem
 		private DebugDrawing[] debugInfo; // For drawing force gizmos
 		public float percentSubmerged = 0f;
 
-		public GameObject childObject;
+		public GameObject childObject; //Object that holds the mesh for the DOTS Entity to generate and sync with
 
 		[ContextMenu("Initialize")]
 		void Init()
@@ -379,22 +379,24 @@ namespace WaterSystem
                 body.Convert(conversionSystem.GetPrimaryEntity(body), dstManager, conversionSystem);
 
 
+			//Generate a graphical representation
 			if (childObject != null)
 			{
 				dstManager.AddComponent(entity, typeof(SyncTransformTag));
 
-				GameObject go = Instantiate(childObject, transform.position, transform.rotation) as GameObject;
+				childObject = Instantiate(childObject, transform.position, transform.rotation) as GameObject;
 
-				if(go.GetComponent<BuoyantObject>()) Destroy(go.GetComponent<BuoyantObject>());
-				if(go.GetComponent<Engine>()) Destroy(go.GetComponent<Engine>());
-				if(go.GetComponent<BoatController>()) Destroy(go.GetComponent<BoatController>());
-				if (go.GetComponent<Rigidbody>()) Destroy(go.GetComponent<Rigidbody>());
-				if (go.GetComponent<Collider>()) Destroy(go.GetComponent<Collider>());
+				if(childObject.GetComponent<BuoyantObject>()) Destroy(childObject.GetComponent<BuoyantObject>());
+				if(childObject.GetComponent<Engine>()) Destroy(childObject.GetComponent<Engine>());
+				if (childObject.GetComponentInChildren<Engine>()) Destroy(childObject.GetComponentInChildren<Engine>());
+				if (childObject.GetComponent<BoatController>()) Destroy(childObject.GetComponent<BoatController>());
+				if (childObject.GetComponent<Rigidbody>()) Destroy(childObject.GetComponent<Rigidbody>());
+				if (childObject.GetComponent<Collider>()) Destroy(childObject.GetComponent<Collider>());
 
 
-				go.transform.parent = transform.parent;
+				childObject.transform.parent = transform.parent;
 
-				DOTSTransformManager.Register(entity, go.transform);
+				DOTSTransformManager.Register(entity, childObject.transform);
 			}
 		}
 

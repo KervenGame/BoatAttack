@@ -19,12 +19,9 @@ public class UpdateObjectTransformSystem : JobComponentSystem
 	NativeArray<float3> positions;
 	NativeArray<quaternion> rotations;
 
-	int totalCount;
 
 	protected override void OnCreate()
 	{
-		totalCount = 0;
-
 		entities = new NativeArray<Entity>(512, Allocator.Persistent);
 		positions = new NativeArray<float3>(512, Allocator.Persistent);
 		rotations = new NativeArray<quaternion>(512, Allocator.Persistent);
@@ -50,8 +47,6 @@ public class UpdateObjectTransformSystem : JobComponentSystem
 				t.SetPositionAndRotation(positions[i], rotations[i]);
 		}
 
-		SyncJob.count = 0;
-
 		var job = new SyncJob
 		{
 			entities = entities,
@@ -62,7 +57,7 @@ public class UpdateObjectTransformSystem : JobComponentSystem
 		return job.Schedule(this, inputDeps);
 	}
 
-	//[BurstCompile]
+	[BurstCompile]
 	[RequireComponentTag(typeof(SyncTransformTag))]
 	public struct SyncJob : IJobForEachWithEntity<Translation, Rotation>
 	{
@@ -70,12 +65,9 @@ public class UpdateObjectTransformSystem : JobComponentSystem
 		public NativeArray<float3> positions;
 		public NativeArray<quaternion> rotations;
 
-		public static int count;
 
 		public void Execute(Entity entity, int index, ref Translation pos, ref Rotation rot)
 		{
-			count++;
-
 			entities[index] = entity;
 			positions[index] = pos.Value;
 			rotations[index] = rot.Value;
