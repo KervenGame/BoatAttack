@@ -22,7 +22,7 @@ Material:
     serializedVersion: 3
     m_TexEnvs:
     - Texture2D_B222E8F:
-        m_Texture: {fileID: 2800000, guid: 8fd1a09f036e77d46a48c04c8d159cb9, type: 3}
+        m_Texture: {fileID: 2800000, guid: df9440669043d9147bff5a81502c7c1c, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - Texture2D_D9BFD5F1:
@@ -75,9 +75,10 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Floats:
     - BOOLEAN_D0D03BFD: 0
+    - Boolean_F799EE7C: 0
     - VERTEX_ANIMATION: 1
     - Vector1_19FBDA45: 0.1
-    - Vector1_4F6BB00E: 0.8
+    - Vector1_4F6BB00E: 0.875
     - _AlphaClip: 1
     - _BendStrength: 0
     - _Blend: 0
