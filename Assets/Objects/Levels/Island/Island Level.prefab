@@ -1048806,7 +1048806,7 @@ MonoBehaviour:
       type: {class: Data/OceanSettings, ns: WaterSystem, asm: WaterSystem}
       data:
         waterGeomType: 0
-        refType: 1
+        refType: 3
         planarSettings:
           m_ResolutionMode: 2
           m_ResolutionMultipliter: 1
@@ -1048822,9 +1048822,9 @@ MonoBehaviour:
           m_RendererMode: 0
           m_RendererIndex: 0
         SsrSettings:
-          Steps: 16
-          StepSize: 0.1
-          Thickness: 2
+          Steps: 8
+          StepSize: 0.05
+          Thickness: 1
         isInfinite: 0
         distanceBlend: 100
         randomSeed: 3234
