@@ -1048806,7 +1048806,7 @@ MonoBehaviour:
       type: {class: Data/OceanSettings, ns: WaterSystem, asm: WaterSystem}
       data:
         waterGeomType: 0
-        refType: 3
+        refType: 2
         planarSettings:
           m_ResolutionMode: 2
           m_ResolutionMultipliter: 1
@@ -1048819,8 +1048819,8 @@ MonoBehaviour:
             m_Bits: 4294967295
           m_Shadows: 0
           m_ObliqueProjection: 1
-          m_RendererMode: 0
-          m_RendererIndex: 0
+          m_RendererMode: 2
+          m_RendererIndex: 1
         SsrSettings:
           Steps: 8
           StepSize: 0.05
@@ -1049473,17 +1049473,17 @@ PrefabInstance:
     - target: {fileID: 260768678613927326, guid: e8d3746aee68c468f86cbabb0b56502f,
         type: 3}
       propertyPath: m_Lens.m_SensorSize.x
-      value: 1.7773438
+      value: 1.7777778
       objectReference: {fileID: 0}
     - target: {fileID: 398479823480385625, guid: e8d3746aee68c468f86cbabb0b56502f,
         type: 3}
       propertyPath: m_Lens.m_SensorSize.x
-      value: 1.7773438
+      value: 1.7777778
       objectReference: {fileID: 0}
     - target: {fileID: 1883105363741038948, guid: e8d3746aee68c468f86cbabb0b56502f,
         type: 3}
       propertyPath: m_Lens.m_SensorSize.x
-      value: 1.7773438
+      value: 1.7777778
       objectReference: {fileID: 0}
     - target: {fileID: 3027621729415438540, guid: e8d3746aee68c468f86cbabb0b56502f,
         type: 3}
@@ -1049493,12 +1049493,12 @@ PrefabInstance:
     - target: {fileID: 3310089933708772932, guid: e8d3746aee68c468f86cbabb0b56502f,
         type: 3}
       propertyPath: m_Lens.m_SensorSize.x
-      value: 1.7773438
+      value: 1.7777778
       objectReference: {fileID: 0}
     - target: {fileID: 4171208380525903247, guid: e8d3746aee68c468f86cbabb0b56502f,
         type: 3}
       propertyPath: m_Lens.m_SensorSize.x
-      value: 1.7773438
+      value: 1.7777778
       objectReference: {fileID: 0}
     - target: {fileID: 5076232292041737950, guid: e8d3746aee68c468f86cbabb0b56502f,
         type: 3}
@@ -1049583,22 +1049583,22 @@ PrefabInstance:
     - target: {fileID: 6005287513089120983, guid: e8d3746aee68c468f86cbabb0b56502f,
         type: 3}
       propertyPath: m_Lens.m_SensorSize.x
-      value: 1.7773438
+      value: 1.7777778
       objectReference: {fileID: 0}
     - target: {fileID: 6325169933702733774, guid: e8d3746aee68c468f86cbabb0b56502f,
         type: 3}
       propertyPath: m_Lens.m_SensorSize.x
-      value: 1.7773438
+      value: 1.7777778
       objectReference: {fileID: 0}
     - target: {fileID: 6328882832758001489, guid: e8d3746aee68c468f86cbabb0b56502f,
         type: 3}
       propertyPath: m_Lens.m_SensorSize.x
-      value: 1.7773438
+      value: 1.7777778
       objectReference: {fileID: 0}
     - target: {fileID: 7011785049636061889, guid: e8d3746aee68c468f86cbabb0b56502f,
         type: 3}
       propertyPath: m_Lens.m_SensorSize.x
-      value: 1.7773438
+      value: 1.7777778
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: e8d3746aee68c468f86cbabb0b56502f, type: 3}
