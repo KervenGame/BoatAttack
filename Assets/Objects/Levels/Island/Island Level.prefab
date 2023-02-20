@@ -1048797,7 +1048797,6 @@ MonoBehaviour:
     onmiDir: 0
   settingsData:
     rid: 6822551097165479937
-  resources: {fileID: 11400000, guid: 40615c805d6e84ce7800418367985fe1, type: 2}
   shadingDebug: 0
   references:
     version: 2
@@ -1048805,33 +1048804,13 @@ MonoBehaviour:
     - rid: 6822551097165479937
       type: {class: Data/OceanSettings, ns: WaterSystem, asm: WaterSystem}
       data:
-        waterGeomType: 0
-        refType: 2
-        planarSettings:
-          m_ResolutionMode: 2
-          m_ResolutionMultipliter: 1
-          m_ResolutionCustom:
-            x: 320
-            y: 180
-          m_ClipPlaneOffset: 0
-          m_ReflectLayers:
-            serializedVersion: 2
-            m_Bits: 4294967295
-          m_Shadows: 0
-          m_ObliqueProjection: 1
-          m_RendererMode: 2
-          m_RendererIndex: 1
-        SsrSettings:
-          Steps: 8
-          StepSize: 0.05
-          Thickness: 1
         isInfinite: 0
         distanceBlend: 100
         randomSeed: 3234
         cubemapRefType: {fileID: 0}
-        _waterMaxVisibility: 7.7
-        _absorptionColor: {r: 0.2, g: 0.8, b: 0.686347, a: 1}
-        _scatteringColor: {r: 0.0748042, g: 0.38679248, b: 0.32199377, a: 1}
+        _waterMaxVisibility: 4
+        _absorptionColor: {r: 0.2, g: 0.7884852, b: 0.8, a: 1}
+        _scatteringColor: {r: 0.17372729, g: 0.6037736, b: 0.5123887, a: 1}
         _waves: []
         _customWaves: 0
         _basicWaveSettings:

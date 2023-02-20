@@ -1,7 +1,6 @@
 ﻿using UnityEditor;
 using UnityEngine;
 using Unity.Mathematics;
-using UnityEditor.Graphs;
 using static BoatAttack.WaypointGroup;
 
 [CustomPropertyDrawer(typeof(Waypoint))]
