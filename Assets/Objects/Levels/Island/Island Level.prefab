@@ -1049429,6 +1049429,26 @@ PrefabInstance:
       propertyPath: m_Name
       value: Environment Objects
       objectReference: {fileID: 0}
+    - target: {fileID: 6924700597707372619, guid: 0c7985f2d9089445f8defe14345f3439,
+        type: 3}
+      propertyPath: m_Waypoints.Array.data[0].tangent.x
+      value: -1.4387817
+      objectReference: {fileID: 0}
+    - target: {fileID: 6924700597707372619, guid: 0c7985f2d9089445f8defe14345f3439,
+        type: 3}
+      propertyPath: m_Waypoints.Array.data[0].tangent.z
+      value: -16.470879
+      objectReference: {fileID: 0}
+    - target: {fileID: 6924700597707372619, guid: 0c7985f2d9089445f8defe14345f3439,
+        type: 3}
+      propertyPath: m_Waypoints.Array.data[0].position.x
+      value: 84.884346
+      objectReference: {fileID: 0}
+    - target: {fileID: 6924700597707372619, guid: 0c7985f2d9089445f8defe14345f3439,
+        type: 3}
+      propertyPath: m_Waypoints.Array.data[0].position.z
+      value: 35.78804
+      objectReference: {fileID: 0}
     - target: {fileID: 8063893245182018176, guid: 0c7985f2d9089445f8defe14345f3439,
         type: 3}
       propertyPath: m_Materials.Array.size
@@ -1049467,7 +1049487,7 @@ PrefabInstance:
     - target: {fileID: 3027621729415438540, guid: e8d3746aee68c468f86cbabb0b56502f,
         type: 3}
       propertyPath: m_ChildCameras.Array.size
-      value: 0
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 3310089933708772932, guid: e8d3746aee68c468f86cbabb0b56502f,
         type: 3}
@@ -1049607,12 +1049627,12 @@ PrefabInstance:
     - target: {fileID: 2643960080299466289, guid: af7e3352382514479b91bf48c1e8f88e,
         type: 3}
       propertyPath: m_LightCookieOffset.x
-      value: 1403.6985
+      value: 1065.1489
       objectReference: {fileID: 0}
     - target: {fileID: 2643960080299466289, guid: af7e3352382514479b91bf48c1e8f88e,
         type: 3}
       propertyPath: m_LightCookieOffset.y
-      value: 513.38983
+      value: 548.0568
       objectReference: {fileID: 0}
     - target: {fileID: 4503953258026586762, guid: af7e3352382514479b91bf48c1e8f88e,
         type: 3}
